@@ -170,9 +170,11 @@ export default async function AIForPage({ params }: AIForPageProps) {
           <span className="font-medium text-slate-900">AI for {pluralRole(role.name)}</span>
         </nav>
 
-        <div className="h-16 w-16 rounded-lg bg-orange-50 text-4xl flex items-center justify-center mb-4" aria-hidden="true">
-          {role.icon || ''}
-        </div>
+        {!pageBody && (
+          <div className="h-16 w-16 rounded-lg bg-orange-50 text-4xl flex items-center justify-center mb-4" aria-hidden="true">
+            {role.icon || ''}
+          </div>
+        )}
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           {pageBody?.h1 ?? `AI for ${pluralRole(role.name)}`}
         </h1>
@@ -297,9 +299,11 @@ export default async function AIForPage({ params }: AIForPageProps) {
           <span className="font-medium text-slate-900">AI for {task.name}</span>
         </nav>
 
-        <div className="h-16 w-16 rounded-lg bg-orange-50 text-4xl flex items-center justify-center mb-4" aria-hidden="true">
-          {task.icon || ''}
-        </div>
+        {!pageBody && (
+          <div className="h-16 w-16 rounded-lg bg-orange-50 text-4xl flex items-center justify-center mb-4" aria-hidden="true">
+            {task.icon || ''}
+          </div>
+        )}
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           {pageBody?.h1 ?? `AI for ${task.name}`}
         </h1>
