@@ -8,7 +8,7 @@ import { getTaskBySlug, getTaskSlugs } from '@/lib/queries/tasks'
 import { getWorkflowsByRoleId, getWorkflowsBySlugs, getWorkflowsByTaskId } from '@/lib/queries/workflows'
 import { getHubWorkflowSlugs } from '@/lib/hub-workflows'
 import { WorkflowCard } from '@/components/cards/workflow-card'
-import { breadcrumbSchema, collectionPageSchema, faqSchema, jsonLdScriptProps } from '@/lib/schema'
+import { breadcrumbSchema, collectionPageSchema, extractFaqFromMarkdown, faqSchema, jsonLdScriptProps } from '@/lib/schema'
 import { getAiForExtras } from '@/lib/ai-for-extras'
 import { AiForExtras } from '@/components/sections/ai-for-extras'
 import { NewsletterInline } from '@/components/sections/newsletter-inline'
@@ -28,6 +28,10 @@ import { SITE_URL } from '@/lib/site'
 import { pageMetadata } from '@/lib/metadata'
 import { contentDate, pluralRole } from '@/lib/utils'
 import { Byline } from '@/components/ui/byline'
+import { InlineLinks } from '@/components/ui/inline-links'
+import { MarkdownContent } from '@/components/markdown-content'
+import { getPageBody, pageUpdatedAt, type PageBody } from '@/lib/page-bodies'
+import { splitAtMarkers } from '@/lib/markdown-split'
 
 export async function generateStaticParams() {
   const [roles, tasks] = await Promise.all([getRoleSlugs(), getTaskSlugs()])
@@ -51,6 +55,36 @@ function HubJumpLinks({ workflows, guide, faqs }: { workflows: number; guide: bo
       {guide && <a href="#how-ai-helps" className={link}>How AI helps</a>}
       {faqs && <a href="#faqs" className={link}>FAQs</a>}
     </p>
+  )
+}
+
+/**
+ * A hub's written page body (marketing/page-bodies/ai-for/<slug>.md), in place
+ * of the workflow grid and the fixed overview sections. The grid shows only
+ * where the body has a <!-- workflows --> marker.
+ */
+function HubBody({ body, workflows, heading }: {
+  body: PageBody
+  workflows: Parameters<typeof WorkflowCard>[0]['workflow'][]
+  heading: string
+}) {
+  return (
+    <div id="how-ai-helps" className="max-w-3xl scroll-mt-20">
+      {splitAtMarkers(body.body).map((seg, i) =>
+        seg.kind === 'markdown' ? (
+          <MarkdownContent key={i} content={seg.text} />
+        ) : seg.name === 'workflows' && workflows.length > 0 ? (
+          <section key={i} id="workflows" className="my-10 scroll-mt-20">
+            <h2 className="mb-6 border-b border-slate-200 pb-3 text-2xl font-bold text-slate-900">{heading}</h2>
+            <div className="grid gap-6 sm:grid-cols-2">
+              {workflows.map((workflow) => (
+                <WorkflowCard key={workflow.slug} workflow={workflow} />
+              ))}
+            </div>
+          </section>
+        ) : null
+      )}
+    </div>
   )
 }
 
@@ -88,6 +122,8 @@ export default async function AIForPage({ params }: AIForPageProps) {
   const { slug } = await params
   const serviceCta = getServiceCta('ai-for', slug)
   const extras = getAiForExtras(slug)
+  const pageBody = getPageBody('ai-for', slug)
+  const faqItems = pageBody ? extractFaqFromMarkdown(pageBody.body) : extras?.faqs ?? []
 
   // Try role first
   const role = await getRoleBySlug(slug)
@@ -107,7 +143,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
         { name: `AI for ${pluralRole(role.name)}` },
       ]),
       collectionPageSchema({
-        name: `AI for ${pluralRole(role.name)}`,
+        name: pageBody?.h1 ?? `AI for ${pluralRole(role.name)}`,
         description: role.description || `AI workflows and prompts for ${role.name} in construction`,
         url: `${SITE_URL}/ai-for/${role.slug}`,
         items: workflows.map((w) => ({
@@ -115,7 +151,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
           url: `${SITE_URL}/ai-workflows/${w.slug}`,
         })),
       }),
-      ...(extras && extras.faqs.length > 0 ? [faqSchema(extras.faqs)] : []),
+      ...(faqItems.length > 0 ? [faqSchema(faqItems)] : []),
     ]
 
     return (
@@ -138,23 +174,29 @@ export default async function AIForPage({ params }: AIForPageProps) {
           {role.icon || ''}
         </div>
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-          AI for {pluralRole(role.name)}
+          {pageBody?.h1 ?? `AI for ${pluralRole(role.name)}`}
         </h1>
-        {role.description && (
+        {pageBody ? (
+          <p className="mb-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+            <InlineLinks text={pageBody.intro} />
+          </p>
+        ) : role.description && (
           <p className="mb-4 max-w-2xl text-lg leading-relaxed text-slate-600">
             {role.description}
           </p>
         )}
-        <Byline path={`/ai-for/${slug}`} updatedAt={contentDate(role)} className="mb-8" />
-        <StartHere path={`ai-for/${slug}`} className="-mt-4 mb-8" />
+        <Byline path={`/ai-for/${slug}`} updatedAt={pageUpdatedAt(contentDate(role), pageBody)} className="mb-8" />
+        {!pageBody && <StartHere path={`ai-for/${slug}`} className="-mt-4 mb-8" />}
 
-        <HubJumpLinks
+        {!pageBody && <HubJumpLinks
           workflows={workflows.length}
           guide={Boolean(role.long_description || extras)}
           faqs={Boolean(extras?.faqs.length)}
-        />
+        />}
 
-        {workflows.length > 0 ? (
+        {pageBody ? (
+          <HubBody body={pageBody} workflows={workflows} heading={`${workflows.length} AI workflows`} />
+        ) : workflows.length > 0 ? (
           <section id="workflows" className="scroll-mt-20">
             <h2 className="mb-6 border-b border-slate-200 pb-3 text-2xl font-bold text-slate-900">
               {workflows.length} AI workflows for {pluralRole(role.name)}
@@ -179,7 +221,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
           moreLabel="All daily ideas for this role"
         />
 
-        {(role.long_description || extras) && (
+        {!pageBody && (role.long_description || extras) && (
           <div id="how-ai-helps" className="mt-12 scroll-mt-20">
           {role.long_description && (
             <div className="mb-10 max-w-3xl">
@@ -228,7 +270,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
         { name: `AI for ${task.name}` },
       ]),
       collectionPageSchema({
-        name: `AI for ${task.name}`,
+        name: pageBody?.h1 ?? `AI for ${task.name}`,
         description: task.description || `AI workflows and prompts for ${task.name} in construction`,
         url: `${SITE_URL}/ai-for/${task.slug}`,
         items: workflows.map((w) => ({
@@ -236,7 +278,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
           url: `${SITE_URL}/ai-workflows/${w.slug}`,
         })),
       }),
-      ...(extras && extras.faqs.length > 0 ? [faqSchema(extras.faqs)] : []),
+      ...(faqItems.length > 0 ? [faqSchema(faqItems)] : []),
     ]
 
     return (
@@ -259,23 +301,29 @@ export default async function AIForPage({ params }: AIForPageProps) {
           {task.icon || ''}
         </div>
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-          AI for {task.name}
+          {pageBody?.h1 ?? `AI for ${task.name}`}
         </h1>
-        {task.description && (
+        {pageBody ? (
+          <p className="mb-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+            <InlineLinks text={pageBody.intro} />
+          </p>
+        ) : task.description && (
           <p className="mb-4 max-w-2xl text-lg leading-relaxed text-slate-600">
             {task.description}
           </p>
         )}
-        <Byline path={`/ai-for/${slug}`} updatedAt={contentDate(task)} className="mb-8" />
-        <StartHere path={`ai-for/${slug}`} className="-mt-4 mb-8" />
+        <Byline path={`/ai-for/${slug}`} updatedAt={pageUpdatedAt(contentDate(task), pageBody)} className="mb-8" />
+        {!pageBody && <StartHere path={`ai-for/${slug}`} className="-mt-4 mb-8" />}
 
-        <HubJumpLinks
+        {!pageBody && <HubJumpLinks
           workflows={workflows.length}
           guide={Boolean(task.long_description || extras)}
           faqs={Boolean(extras?.faqs.length)}
-        />
+        />}
 
-        {workflows.length > 0 ? (
+        {pageBody ? (
+          <HubBody body={pageBody} workflows={workflows} heading={`${workflows.length} AI workflows`} />
+        ) : workflows.length > 0 ? (
           <section id="workflows" className="scroll-mt-20">
             <h2 className="mb-6 border-b border-slate-200 pb-3 text-2xl font-bold text-slate-900">
               {workflows.length} AI workflows for {task.name.toLowerCase()}
@@ -293,7 +341,7 @@ export default async function AIForPage({ params }: AIForPageProps) {
         <ServiceCTA config={serviceCta} utmContent={`ai-for-${slug}`} className="max-w-3xl" />
         <ConstructionRatingNote note={getConstructionRatingNote('ai-for', slug)} className="max-w-3xl" />
 
-        {(task.long_description || extras) && (
+        {!pageBody && (task.long_description || extras) && (
           <div id="how-ai-helps" className="mt-12 scroll-mt-20">
           {task.long_description && (
             <div className="mb-10 max-w-3xl">

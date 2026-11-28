@@ -1,7 +1,7 @@
 import rawBodies from '@/content/page-bodies.generated.json'
 
 /**
- * Written page bodies for template and tool pages, compiled from
+ * Written page bodies for template, tool and /ai-for hub pages, compiled from
  * marketing/page-bodies/<section>/<slug>.md. Where a page has one, it
  * replaces the page's fixed database sections. Drafts only show in local
  * development.
@@ -19,7 +19,7 @@ export interface PageBody {
 
 const ALL = rawBodies as Record<string, PageBody>
 
-export function getPageBody(section: 'templates' | 'ai-tools' | 'tools', slug: string): PageBody | null {
+export function getPageBody(section: 'templates' | 'ai-tools' | 'tools' | 'ai-for', slug: string): PageBody | null {
   const body = ALL[`${section}/${slug}`]
   if (!body) return null
   if (body.status !== 'approved' && process.env.NODE_ENV !== 'development') return null
