@@ -12,7 +12,7 @@ meta_description: "How AI cost estimation works in UK construction: take-off, Bo
 
 **AI cost estimation**, often called AI construction estimating, uses AI tools to speed up and check the work of pricing a job: reading drawings and specifications, drafting quantities and a bill of quantities, applying rates, spotting scope gaps and comparing subcontract quotes. It doesn't replace the estimator. It takes the slow, repetitive parts so you can spend your time on judgement.
 
-This guide explains where AI genuinely helps in estimating, where it is dangerous, how the main tool types compare, and walks through a realistic UK worked example on a small commercial fit-out. For every estimating and cost workflow in one place, see [AI for cost estimation](/ai-for/cost-estimation).
+This guide explains where AI genuinely helps in estimating, where it is dangerous, how the main tool types compare, and walks through a realistic UK worked example on a small commercial fit-out. For every estimating and cost workflow in one place, see [cost estimation workflows for estimators](/ai-for/cost-estimation).
 
 ## Why is estimating a good fit for AI?
 
