@@ -1,5 +1,9 @@
 {
  "roles/bim-manager": {
   "meta_title": "AI for BIM Managers: Workflows, Guides and Prompts (UK)"
+ },
+ "tasks/cost-estimation": {
+  "meta_title": "Cost Estimation Workflows: What AI Does for Estimators",
+  "meta_description": "What AI does for estimators and QSs day to day: cost plans, bid pricing schedules and BOQ sections, with free prompts and the checks that stay with you."
  }
 }
