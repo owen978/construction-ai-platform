@@ -157,7 +157,9 @@ For qualification stage questions, see our [PQQ and PAS 91 guide](/guides/constr
 
 ## Worked example: levelling three groundworks quotes
 
-Here is prompt 10 on a real-style tender.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is prompt 10 on a typical tender.
 
 **The project:** a two-storey, 1,850 m² GIFA primary school extension in Nottinghamshire. Single-stage design and build tender under JCT Design and Build 2024, measured to NRM2, 52-week programme. The main contractor will be principal contractor under CDM 2015.
 

@@ -112,6 +112,8 @@ For most UK contractors with under 250 staff, the general AI assistant is where 
 
 ## A worked example: one week of AI on a UK project
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here is how a 40-person main contractor might use AI across a single week on a £6.5m, three-storey primary school extension in Leicestershire, built under a JCT Design and Build 2016 contract.
 
 **Monday.** The site manager arrives to an email from the architect with revised drainage drawings. She pastes the revision note into AI and asks for a summary of what changed and which trades are affected. It takes two minutes. She then drafts a toolbox talk on the new excavation depths near the existing school boundary, with AI tailoring it to live school operations and pupil safety.

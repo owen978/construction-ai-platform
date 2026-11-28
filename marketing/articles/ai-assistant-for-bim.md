@@ -94,6 +94,8 @@ For higher risk residential buildings, ask it to map your information deliverabl
 
 ## A worked UK example: naming audit on a hospital extension
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 A tier two contractor is delivering a 40 million pound hospital extension in the Midlands. The federated model has around 9,000 containers across six task teams. The client's EIRs mandate ISO 19650 naming with a project specific field structure, and the BIM manager has been sampling roughly 200 containers a month by eye because a full audit was never affordable.
 
 The setup took under an hour. The BIM manager exported the full container list from the CDE to CSV: container ID, revision, status code, suitability, and originator. They created a project in their AI tool holding the EIRs, the BEP, the naming convention with three correct examples and two deliberately wrong ones, and a standing instruction to flag rather than fill.

@@ -82,6 +82,8 @@ A general assistant is the right starting point because it works with whatever d
 
 ## Worked example: a monthly progress report on a UK school extension
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here is how the workflow looks on a realistic job.
 
 **The project:** A £4.2 million two-storey teaching block extension to a secondary school in Leicestershire, JCT Design and Build 2024, 48 week programme, currently in month 7. The PM is running the job with one site manager and a part-time QS.

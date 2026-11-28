@@ -66,6 +66,8 @@ Setting risk and inflation out explicitly is one of the most important disciplin
 
 ## A worked cost plan example
 
+**Example: illustrative figures, not a real project or current cost data.**
+
 Here is a simplified order of cost estimate for a small UK project, to show how the build-up works.
 
 **Project:** New 2-storey community health centre, gross internal floor area (GIFA) 1,200 m2. Location factor and specification broadly mid-range. Estimate prepared at RIBA Stage 1 using cost per m2 benchmarks.

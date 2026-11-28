@@ -57,6 +57,8 @@ Steps 2 and 3 are where AI saves the most time, because they are the reading-hea
 
 ## A UK worked example
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 A main contractor is evaluating three returns for a groundworks and substructure package on a mid-size residential scheme. The headline numbers look like this:
 
 - **Bidder A:** £842,000

@@ -107,7 +107,9 @@ Even with training switched off, apply some simple rules:
 
 ## A UK worked example: pricing a single-storey rear extension
 
-Here is how a small building contractor in Leeds used only free AI tools and a spreadsheet to put together a tender for a 24 m² single-storey rear extension with a flat roof, priced under a JCT Minor Works contract.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how a small building contractor in Leeds could use only free AI tools and a spreadsheet to put together a tender for a 24 m² single-storey rear extension with a flat roof, priced under a JCT Minor Works contract.
 
 **Step 1: Tender pack summary (Claude, free).** The estimator removed the client's name and address, then uploaded the architect's specification (14 pages) and the tender letter. Prompt: "Summarise this tender pack for a building contractor. List the contract form, key dates, scope of works by element, items the contractor must design, provisional sums, and anything unusual." The summary flagged a contractor-designed warm roof and a provisional sum of £1,500 for drainage diversion that had no description.
 

@@ -151,7 +151,9 @@ You can pair this with our [free fire risk assessment template](/templates/fire-
 
 ## A worked example: reviewing a roofing subcontractor's RAMS
 
-Here is how prompt 1 works on a real-world style submission. A principal contractor is building a two-storey steel-framed industrial unit in Northamptonshire. The project has been notified to the HSE on an F10 because it will last more than 30 working days with more than 20 workers on site at once. The roofing subcontractor submits a four-page RAMS for installing composite roof panels.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how prompt 1 works on a typical submission. A principal contractor is building a two-storey steel-framed industrial unit in Northamptonshire. The project has been notified to the HSE on an F10 because it will last more than 30 working days with more than 20 workers on site at once. The roofing subcontractor submits a four-page RAMS for installing composite roof panels.
 
 The H&S manager pastes the RAMS into Claude with prompt 1. Within a minute it returns a table. A shortened version looks like this:
 

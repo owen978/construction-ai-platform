@@ -177,7 +177,9 @@ Full workflow: [generate meeting minutes](/ai-workflows/generate-meeting-minutes
 
 ## A worked UK example: one prompt, one Tuesday
 
-Here is how prompt 1 performed on a real-style day on a 24-unit housing scheme in Leicester, built under a JCT Design and Build contract with a £5.8m contract sum.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how prompt 1 might work on a typical day on a 24-unit housing scheme in Leicester, built under a JCT Design and Build contract with a £5.8m contract sum.
 
 The site manager, Priya, typed these notes into her phone at 16:40:
 

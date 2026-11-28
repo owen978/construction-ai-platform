@@ -90,19 +90,21 @@ Two or three case studies of comparable projects, with client names, contract va
 
 ## A worked example: a groundworks subcontractor's PQQ
 
-Consider **Hartley Groundworks Ltd**, a Yorkshire subcontractor with £4.2m turnover and 28 staff. They are invited to pre-qualify for a groundworks package on a £14m residential scheme for a regional main contractor. The package is worth £1.6m.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Consider a Yorkshire groundworks subcontractor with £4.2m turnover and 28 staff. They are invited to pre-qualify for a groundworks package on a £14m residential scheme for a regional main contractor. The package is worth £1.6m.
 
 Here is how the PQQ actually plays out.
 
-**Financial.** The main contractor's threshold is that no package should exceed 40 percent of the subcontractor's turnover. £1.6m against £4.2m is 38 percent. Hartley passes, but narrowly, and their answer should proactively address it: current order book, available facilities, and the fact that the package is phased over 14 months so the peak monthly exposure is modest. Saying nothing here invites the buyer to draw their own conclusion.
+**Financial.** The main contractor's threshold is that no package should exceed 40 percent of the subcontractor's turnover. £1.6m against £4.2m is 38 percent. The subcontractor passes, but narrowly, and their answer should proactively address it: current order book, available facilities, and the fact that the package is phased over 14 months so the peak monthly exposure is modest. Saying nothing here invites the buyer to draw their own conclusion.
 
-**Health and safety.** Hartley had one RIDDOR reportable incident 20 months ago: an operative fractured a wrist stepping into an unmarked service trench. Concealing it is not an option, because the HSE record is public and a discovered omission is an automatic fail on honesty grounds. The correct answer states the incident factually, then describes what changed: revised permit-to-dig procedure, mandatory GPR survey before any excavation, and a supervisor sign-off gate added to the excavation method statement. Buyers do not expect a zero-incident history from a groundworks contractor. They expect evidence that you learn.
+**Health and safety.** The subcontractor had one RIDDOR reportable incident 20 months ago: an operative fractured a wrist stepping into an unmarked service trench. Concealing it is not an option, because the HSE record is public and a discovered omission is an automatic fail on honesty grounds. The correct answer states the incident factually, then describes what changed: revised permit-to-dig procedure, mandatory GPR survey before any excavation, and a supervisor sign-off gate added to the excavation method statement. Buyers do not expect a zero-incident history from a groundworks contractor. They expect evidence that you learn.
 
 **Technical capability.** Their three strongest case studies by value are all commercial, not residential. The residential job they should cite is smaller (£900k) but matches the sector, the ground conditions, and the main contractor's own procurement route. Sector match beats headline value almost every time at pre-qualification.
 
 **Insurance.** Their public liability certificate expires 11 days after the submission deadline. Technically valid. In practice, they should attach both the current certificate and the broker's written confirmation of renewal terms, because an evaluator with a scoring matrix in front of them will mark an about-to-expire certificate down and will not ring you to ask.
 
-**Time cost.** Hartley's commercial manager historically spent about two working days on a PQQ of this size, most of it rewriting answers he had already written for a different buyer six weeks earlier. That is the problem worth solving.
+**Time cost.** The subcontractor's commercial manager historically spent about two working days on a PQQ of this size, most of it rewriting answers he had already written for a different buyer six weeks earlier. That is the problem worth solving.
 
 ## Build an answer library once, reuse it forever
 

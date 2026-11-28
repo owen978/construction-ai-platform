@@ -113,6 +113,8 @@ The pattern is clear. **Buy AI construction software when the task depends on da
 
 ## A worked example: a Bristol contractor chooses its software
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Consider a regional main contractor based in Bristol with a turnover of £28m, around 60 staff and eight to ten live projects, mostly education and residential schemes between £1m and £6m under JCT Design and Build contracts. The directors were being approached by several software vendors and wanted a plan.
 
 **Step 1: Find the expensive bottlenecks.** Rather than starting with products, the commercial director asked each department where time was being lost. Three answers stood out. The estimating team of three was spending about 12 hours of measurement on each tender and submitting roughly 70 tenders a year. Site managers were spending close to an hour a day on reports and records. And two recent final account disputes had turned on what was installed by a given date, with little photographic evidence to settle them.

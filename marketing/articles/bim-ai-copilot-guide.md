@@ -125,6 +125,8 @@ That last instruction is the closest thing to a magic phrase in this whole disci
 
 ## A worked example: Stage 4 on a UK secondary school
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 A four-form-entry secondary school, roughly £28m, ISO 19650 compliant delivery, a main contractor BIM manager with an architect, structural engineer, and M&E consultant modelling separately. Design freeze is in three weeks. Here is a genuine Tuesday morning.
 
 **The question from the project director:** "Are we going to hit the Stage 4 data drop, and what is going to stop us?"

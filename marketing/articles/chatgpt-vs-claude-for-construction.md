@@ -92,7 +92,9 @@ Prices and features change often, so treat the table as a guide and check each p
 
 ## A worked UK example: one subcontract package, both tools
 
-To make the comparison concrete, here is a test based on a typical package review.
+**Example: illustrative figures for a typical project, not a real job.**
+
+To make the comparison concrete, here is how each tool might handle a typical package review.
 
 **The job:** A 30-person main contractor in Leeds is placing a drylining and partitions package on a £5.2 million school extension under JCT Design and Build 2024. The commercial manager has a 64 page subcontract pack: the main contractor's standard subcontract amendments, the package scope, the specification section for partitions and ceilings, the programme extract and the subcontractor's tender return with a covering letter of qualifications.
 

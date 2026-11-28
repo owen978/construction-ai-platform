@@ -103,7 +103,9 @@ Each of these has a ready-made prompt in our [AI workflows library](/ai-workflow
 
 ## A worked example: choosing AI tools for a UK main contractor
 
-Here is a realistic example of how a mid-size firm might set this up.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how a mid-size firm might set this up.
 
 **The business:** a regional main contractor in the East Midlands, 45 staff, turnover around £28 million, mainly education and residential frameworks. Microsoft 365 throughout. No Procore or ACC; drawings and documents live in SharePoint. Two estimators use Bluebeam.
 

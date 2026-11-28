@@ -174,7 +174,9 @@ Our [snagging list workflow](/ai-workflows/generate-snagging-list-template) and 
 
 ## Worked example: a daily site report from phone notes
 
-Here is prompt 1 on a real-style job.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is prompt 1 on a typical job.
 
 **The project:** 42 new-build apartments over four storeys in Leeds, timber frame on a concrete podium. JCT Design and Build 2024. The main contractor is principal contractor under CDM 2015. Week 23 of a 64-week programme.
 

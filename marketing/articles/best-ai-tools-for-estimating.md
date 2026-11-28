@@ -102,7 +102,9 @@ The case is for a combined stack: take-off software with revision comparison, a 
 
 ## A worked UK example: pricing a flat conversion tender
 
-Here is how a stack of tools changes the time spent on a real-world style tender.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how a stack of tools might change the time spent on a typical tender.
 
 **The job:** A 12-person contractor in Bristol is invited to tender for converting a two-storey 1980s office building into four flats. Contract is JCT Intermediate Building Contract 2024, tender period three weeks, estimated value around £650,000. The pack is 240 pages: preliminaries, specification, 38 drawings, a structural report and pre-construction information.
 

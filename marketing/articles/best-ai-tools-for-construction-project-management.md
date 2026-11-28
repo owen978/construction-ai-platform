@@ -111,7 +111,9 @@ Asta Powerproject, Microsoft Project and Primavera P6 remain the programme tools
 
 ## A worked example: AI tools for a UK project manager
 
-Here is a realistic example of how one project manager set this up.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how a project manager might set this up.
 
 **The project:** a £9.4 million two-storey primary school extension in the West Midlands, procured under JCT Design and Build 2024 through a regional framework. 52-week programme in Asta Powerproject. Documents in SharePoint, no Procore or ACC. The client is the local authority, with an external employer's agent.
 

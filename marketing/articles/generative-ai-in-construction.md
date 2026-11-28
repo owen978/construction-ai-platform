@@ -79,6 +79,8 @@ Being honest about the limits is what makes a pilot succeed.
 
 ## A worked UK example: the RAMS backlog
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 A 40 person regional groundworks contractor in the Midlands, turnover around £12m, running six to eight live sites.
 
 **The problem.** Two contracts managers were spending roughly one and a half days a week each producing RAMS, method statements, and COSHH assessments for new work packages. The backlog regularly delayed start on site by two to three days, and the documents were increasingly copy and paste jobs from previous projects, with the previous project's details occasionally left in. Principal contractors were rejecting submissions and asking for rework.

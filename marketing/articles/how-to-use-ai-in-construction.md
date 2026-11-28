@@ -69,6 +69,8 @@ If you have a document, paste it or upload it. Drawings, specification clauses, 
 
 ## Step 3: A full worked example
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here is one complete task from start to finish, so you can see the whole shape of it.
 
 **The job.** A Midlands groundworks subcontractor, roughly 40 staff, needs a RAMS for a deep drainage run on a live industrial estate. Trench depth 2.4m, running water main nearby, traffic route crossing the excavation, six-week duration starting in November. The contracts manager usually spends most of a day on this.

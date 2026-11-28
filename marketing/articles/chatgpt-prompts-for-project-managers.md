@@ -169,7 +169,9 @@ The [construction phase plan template](/templates/construction-phase-plan) is a 
 
 ## Worked example: a monthly report from rough notes
 
-Here is how prompt 12 works on a real-style job.
+**Example: illustrative figures for a typical project, not a real job.**
+
+Here is how prompt 12 works on a typical job.
 
 **The project:** A £6.2m three-storey primary school extension in Leicestershire. NEC4 ECC Option A. Contract completion 21 August 2027, so the school can open for the September term. The contractor is principal contractor under CDM 2015.
 

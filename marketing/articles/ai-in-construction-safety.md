@@ -77,6 +77,8 @@ Two cautions. First, strip names and personal details before uploading anything,
 
 ## A UK worked example: a 40-operative refurbishment project
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Consider a Cat B office refurbishment in Manchester. Value around 2.8 million pounds, thirty-two weeks, peak of forty operatives across eight subcontract packages, occupied building with live floors above. One part-time health and safety advisor covering three projects.
 
 **The starting position.** The advisor gets roughly one day a fortnight on this project. Subcontractor RAMS arrive late and get signed under time pressure. COSHH is a folder of safety data sheets with about a third assessed. Toolbox talks come from a generic pack. Near-miss reports go into a spreadsheet nobody reads.

@@ -109,6 +109,8 @@ If you are choosing between a copilot built into your platform and a general-pur
 
 ## A worked UK example: clash triage on a school project
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 A BIM manager on a two-form entry primary school in Birmingham, RIBA Stage 4, runs a federated clash on the architectural, structural, and MEP models in Navisworks. The result is 3,180 hard clashes. The coordination meeting is in two days.
 
 Previously this meant a full day of manual filtering and a report that still missed things.

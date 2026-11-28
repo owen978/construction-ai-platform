@@ -65,6 +65,8 @@ The pattern is consistent: AI does the reading, drafting, structuring, and forma
 
 ## A worked example: drafting a method statement
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 To make this concrete, here is how a site manager on a UK project might use AI to draft a method statement for a specific task.
 
 **The task:** Installing a precast concrete staircase into a new-build residential block, plots 1 to 8, using a mobile crane.

@@ -169,6 +169,8 @@ Our [golden thread explainer](/guides/golden-thread-construction-explained) cove
 
 ## Worked example: a monthly board pack in half a day
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here are prompts 1, 2, 3 and 11 used together on a realistic month.
 
 **The business:** a regional main contractor based in Nottingham with a turnover of around £48m, working mainly on education, health and residential projects for public and housing association clients under JCT Design and Build 2024 and NEC4 ECC.

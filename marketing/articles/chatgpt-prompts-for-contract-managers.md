@@ -171,6 +171,8 @@ The [monthly progress report workflow](/ai-workflows/draft-monthly-progress-repo
 
 ## Worked example: an NEC4 compensation event caught inside the time bar
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here are prompts 6 and 8 used together on a realistic project.
 
 **The project:** a six-storey, 64-unit residential block in Leeds for a housing association. NEC4 ECC Option C (target contract with activity schedule), with the main contractor as principal contractor under CDM 2015. Contract value around £11.2m, 70-week programme.

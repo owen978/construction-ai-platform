@@ -77,6 +77,8 @@ The safe operating model is simple: AI handles language, structure, and first dr
 
 ## A worked example: analysing three tender returns with AI
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here is how this works in practice on a typical UK job.
 
 **Project:** Refurbishment of a three-storey office, central Bristol. You have issued a groundworks and structures package and received three returns.

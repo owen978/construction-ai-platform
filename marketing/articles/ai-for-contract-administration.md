@@ -29,6 +29,8 @@ It is also genuinely useful for junior staff learning the conventions of contrac
 
 ## Worked example: an NEC4 early warning and compensation event
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 Here is the whole thing end to end, so you can see what goes in and what comes out.
 
 The situation. A £9.4m distribution unit near Avonmouth, NEC4 Option A, contractor's design of the incoming power. Your programme has the substation energised in week 22 so that commissioning of the refrigeration plant can start in week 24. On 6 July the DNO writes to say their outage window has moved and they cannot energise until week 27. Everything downstream of commissioning is now at risk, and practical completion is week 31.

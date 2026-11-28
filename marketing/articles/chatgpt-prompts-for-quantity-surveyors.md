@@ -166,6 +166,8 @@ See [ChatGPT for construction](/ai-tools/chatgpt) and [Claude for construction](
 
 ## Worked example: checking a drylining application in 40 minutes
 
+**Example: illustrative figures for a typical project, not a real job.**
+
 **The job.** A 32-unit residential scheme in Nottingham, JCT Design and Build 2024 main contract, with the drylining package let on a JCT subcontract with 3 percent retention. The drylining subcontractor submits interim application 9.
 
 **The application.** The subcontractor claims a cumulative gross value of £412,600: measured works £381,200 and variations £31,400.
