@@ -12,7 +12,7 @@ import { pageMetadata } from '@/lib/metadata'
 
 export const metadata: Metadata = pageMetadata({
   path: '/tools/rams-generator',
-  title: 'Free AI RAMS Generator: Risk Assessment & Method Statement',
+  title: 'AI RAMS Generator: Free Risk Assessment and Method Statement',
   description:
     'Free AI RAMS generator for UK construction. Describe the task and get a risk assessment and method statement draft to review and sign off. CDM 2015 aware.',
 })
@@ -35,7 +35,7 @@ export default function RamsGeneratorPage() {
     breadcrumbSchema([
       { name: 'Home', url: SITE_URL },
       { name: 'Tools', url: `${SITE_URL}/tools/rams-generator` },
-      { name: 'RAMS Generator' },
+      { name: 'AI RAMS Generator' },
     ]),
     {
       '@context': 'https://schema.org',
@@ -63,7 +63,7 @@ export default function RamsGeneratorPage() {
       <nav className="mb-8 flex items-center gap-2 text-sm text-slate-500">
         <Link href="/" className="hover:text-primary transition-colors">Home</Link>
         <span className="text-slate-300">/</span>
-        <span className="font-medium text-slate-900">RAMS Generator</span>
+        <span className="font-medium text-slate-900">AI RAMS Generator</span>
       </nav>
 
       {/* Hero */}
@@ -72,7 +72,7 @@ export default function RamsGeneratorPage() {
           Free tool
         </span>
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-          Free RAMS Generator
+          {body?.h1 ?? 'Free AI RAMS Generator'}
         </h1>
         <p className="mx-auto max-w-2xl text-lg leading-relaxed text-slate-600">
           {body?.intro ??
