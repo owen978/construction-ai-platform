@@ -53,6 +53,10 @@ export function checkPage({ kind, title, metaTitle, description, metaDescription
     else if (words < 2000) warnings.push(`${words} words; the content rules aim for 2,000 to 3,000.`)
     if (links < 3) errors.push(`only ${links} internal links; link at least 3 related BuildCopilot pages (aim for 5 or more).`)
     else if (links < 5) warnings.push(`${links} internal links; aim for 5 or more.`)
+    // Worked examples carry specific figures, so they must say they're illustrative (never invent results).
+    for (const m of body.matchAll(/^#{2,3} +(.*worked (?:uk )?example.*)$\n+([^\n]*)/gim)) {
+      if (!/illustrative/i.test(m[2])) errors.push(`the "${m[1].trim()}" section doesn't say it's illustrative; make its first line **Example: illustrative figures for a typical project, not a real job.**`)
+    }
     if (!/^## +Frequently asked questions/im.test(body)) warnings.push('no "## Frequently asked questions" section; FAQs answer the follow-up searches and AI overviews pick them up.')
   } else if (links < 2) {
     warnings.push(`${links} internal links; add 2 or 3 to related BuildCopilot pages.`)

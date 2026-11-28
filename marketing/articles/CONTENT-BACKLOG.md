@@ -147,7 +147,7 @@ Reframed from the old aiconstructioncopilot.com comparison pages: these target b
 1. **Direct-answer opening.** First paragraph defines the term in bold and answers the core query in 2-3 sentences. This is what Google AI Overviews and ChatGPT quote.
 2. **Clear H2/H3 structure.** Use `##` and `###`. No walls of text.
 3. **At least one comparison table.** AI engines extract tables readily (e.g. RAMS vs method statement vs risk assessment).
-4. **A worked example.** Concrete, UK-specific, realistic.
+4. **A worked example.** Concrete, UK-specific, realistic, and labelled. The first line under its heading must be `**Example: illustrative figures for a typical project, not a real job.**` Write it as something that could happen ("might", "could", "here is how a contractor might"), never as something that did ("used", "performed", "a test we ran", "real-style"). Never give a made-up firm or person a name, and never present a time saving or result as measured. The publish check refuses a "worked example" heading without the label.
 5. **FAQ section.** End with `## Frequently asked questions` and 5-6 `###` questions. This auto-generates FAQPage schema (built into the guide page).
 6. **5+ internal links** to the relevant template / workflow / role pages and /newsletter (the free weekly newsletter; the £29 Prompt Pack is retired and /prompt-pack only redirects).
 7. **UK construction context.** Reference CDM 2015, RICS, NRM, real cards/tickets where relevant.
