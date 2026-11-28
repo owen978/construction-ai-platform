@@ -1,13 +1,13 @@
 ---
-title: "AI for BIM Model Checking and QA: Rule Setup, Checks and Limits"
+title: "AI for BIM Model Checking and QA: How to Set Up Rules, Run Checks and Know the Limits"
 slug: "ai-bim-model-checking-and-qa"
 description: "AI assisted BIM quality assurance uses language models to check the information layer of a model: naming, metadata, classification, parameter completeness and clash report triage. This guide covers turning EIRs into checking rules, natural language checks on model exports, batch checking, what still needs a rule engine or a human, and a weekly QA loop on a UK project."
 difficulty: "intermediate"
 reading_time_minutes: 16
 featured: false
 sort_order: 15
-meta_title: "AI for BIM Model Checking and QA: Rules, Checks and Limits"
-meta_description: "AI-assisted BIM quality assurance: turning EIRs into checking rules, natural language checks on model exports, clash triage and a UK worked example."
+meta_title: "AI BIM Model Checking: Rule Setup, QA and What AI Misses"
+meta_description: "How to use AI for BIM model checking and QA: writing checking rules, chat-style checks on a model export, unattended batch runs, and what AI can't check."
 ---
 
 **AI-assisted BIM model checking uses an AI assistant to write checking rules, read model exports and group clash reports, while a rule-based checker such as Solibri still does the validation.** It's good at naming, metadata and clash triage. It can't confirm geometry, regulations or design intent, so a competent person still signs off every exchange.
