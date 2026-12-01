@@ -1,0 +1,1 @@
+{"version":1,"query":{"since":"2026-09-01T00:00:00.000Z","until":"2026-12-01T00:00:00.000Z","filter":"country eq 'GB'","limit":10},"data":[{"timestamp":"2026-09-01T00:00:00.000Z","visitors":154,"pageviews":344},{"timestamp":"2026-10-01T00:00:00.000Z","visitors":264,"pageviews":668},{"timestamp":"2026-11-01T00:00:00.000Z","visitors":407,"pageviews":951}]}

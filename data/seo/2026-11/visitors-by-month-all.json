@@ -1,0 +1,1 @@
+{"version":1,"query":{"since":"2026-09-01T00:00:00.000Z","until":"2026-12-01T00:00:00.000Z","limit":10},"data":[{"timestamp":"2026-09-01T00:00:00.000Z","visitors":1137,"pageviews":2218},{"timestamp":"2026-10-01T00:00:00.000Z","visitors":2046,"pageviews":4575},{"timestamp":"2026-11-01T00:00:00.000Z","visitors":2447,"pageviews":4119}]}

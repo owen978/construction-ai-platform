@@ -1,0 +1,8 @@
+# buildcopilot.ai: site data for November 2026
+
+- **UK visitors 407 in November**, after 264 in October and 154 in September: up for the third month running (UK pageviews 951). All-country visitors were 2,447, but about 500 were Singapore, plus China and Hong Kong, almost all bots.
+- **Sources (UK):** Google 244 (155 Oct, 98 Sep), Bing 39 (23, 11), LinkedIn 6 (3, 0), Teams links 6. Google, Bing and LinkedIn are all growing steadily, but the LinkedIn numbers are still small.
+- **AI referrals (all countries) are flat and small:** 14 in September, 16 in October, 10 in November (Gemini 6, Perplexity 3, Meta AI 1; ChatGPT fell from 6 to 0). Too small to read much into. Keep tracking it.
+- **Top UK pages:** /guides/construction-cost-plan-guide (65, up from 34), /templates/cost-plan (43), /guides/chatgpt-prompts-for-construction (28, up from 8), /guides/ai-for-quantity-surveyors-guide (26), /guides/ai-construction-estimating (22). Cost planning and ChatGPT prompt guides are what's growing: write next in that vein (prompts for estimators and project managers already get 16 each), and link the cost-plan guide and template to each other and from the hubs.
+- **Events:** the call bar got its first clicks in November (7 clicks from 6 visitors, 1 of them UK). Dismissals were 85. The template download event still hasn't fired, even though /templates/cost-plan is the second page: check it works, because without it question 1 can't be answered.
+- **Missing:** Search Console isn't reachable from the Mac mini (its Chrome has no access to the property), so questions 2 to 4 (low CTR, nearly-there pages, pages with no impressions) can't be answered this month. No GHL enquiry data.
