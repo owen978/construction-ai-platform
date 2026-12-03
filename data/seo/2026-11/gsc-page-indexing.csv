@@ -1,0 +1,9 @@
+# Search Console Page indexing, sc-domain:buildcopilot.ai, read 3 Dec 2026. Indexed 172, not indexed 124 (headline). The reason rows add up to 126, as shown by Search Console.
+status,reason,source,pages
+indexed,Indexed,,172
+not_indexed,Crawled - currently not indexed,Google systems,72
+not_indexed,Discovered - currently not indexed,Google systems,25
+not_indexed,Excluded by noindex tag,Website,19
+not_indexed,Not found (404),Website,5
+not_indexed,Page with redirect,Website,5
+not_indexed,Server error (5xx),Website,0
