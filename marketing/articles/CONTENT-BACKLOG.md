@@ -82,7 +82,7 @@ First-mover advantage. Each is a hub of ready-to-use prompts for that role, link
 |---|--------|----------------|-------------|------|----------------|
 | 37 | PUBLISHED | building safety act compliance | UK 70 | building-safety-act-construction-guide | /templates/rams, /guides/ai-for-health-and-safety-documentation |
 | 38 | PUBLISHED | cdm regulations | UK / blue ocean | cdm-2015-regulations-explained | /templates/construction-phase-plan, /templates/rams, /ai-workflows/draft-method-statement |
-| 39 | queued | jct vs nec contracts | UK contract intent | jct-vs-nec-contracts-explained | /ai-workflows/summarise-contract-clauses, /ai-for/contracts-manager |
+| 39 | PUBLISHED | jct vs nec contracts | UK contract intent | jct-vs-nec-contracts-explained | /ai-workflows/summarise-contract-clauses, /ai-for/contracts-manager |
 
 ## Wave 6 — New template pages (`/templates/`, published via scripts/publish-template.mjs)
 
