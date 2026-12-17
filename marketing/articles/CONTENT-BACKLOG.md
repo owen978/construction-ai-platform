@@ -91,7 +91,7 @@ These are template pages, not guides. The engine writes a template Markdown file
 | # | Status | Target keyword | Volume / KD | Slug |
 |---|--------|----------------|-------------|------|
 | T1 | PUBLISHED | fire risk assessment template uk | UK 200 / KD 4 | fire-risk-assessment |
-| T2 | queued-template | legionella risk assessment template | UK 150 / KD 0 | legionella-risk-assessment |
+| T2 | PUBLISHED | legionella risk assessment template | UK 150 / KD 0 | legionella-risk-assessment |
 | T3 | queued-template | safe work method statement template | 90 / KD 0 | safe-work-method-statement |
 | T4 | queued-template | jct contract template | UK 150 / KD 0 | jct-contract-template |
 | T5 | queued-template | nec contract template | UK 10 | nec-contract-template |
