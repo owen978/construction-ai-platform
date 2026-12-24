@@ -93,7 +93,7 @@ These are template pages, not guides. The engine writes a template Markdown file
 | T1 | PUBLISHED | fire risk assessment template uk | UK 200 / KD 4 | fire-risk-assessment |
 | T2 | PUBLISHED | legionella risk assessment template | UK 150 / KD 0 | legionella-risk-assessment |
 | T3 | PUBLISHED | safe work method statement template | 90 / KD 0 | safe-work-method-statement |
-| T4 | queued-template | jct contract template | UK 150 / KD 0 | jct-contract-template |
+| T4 | PUBLISHED | jct contract template | UK 150 / KD 0 | jct-contract-template |
 | T5 | queued-template | nec contract template | UK 10 | nec-contract-template |
 
 ## Wave 7 — Software comparison & alternatives guides (high commercial intent, salvaged from the Jan 2026 pSEO topic matrix)
