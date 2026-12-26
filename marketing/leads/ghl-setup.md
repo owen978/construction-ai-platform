@@ -104,6 +104,8 @@ Fields: first and last name, phone (required), email (required), "Services you'r
   - `services-hero`, `services-roadmap`, `services-qs`, `services-ai`, `services-ongoing`, `services-final`, `home`, `about`, `contact`, `newsletter`
 - In GHL, turn on attribution (Settings → Business Profile / Attribution) and build smart lists by `utm_content`. That shows which placement brings the bookings.
 - Vercel Analytics also records `call_bar_click`, `call_bar_dismiss`, `template_download_click` and `template_download_lead`. Custom events need a Vercel plan that includes them.
+  - The two template events only fire once `GHL_DOWNLOAD_WEBHOOK_URL` is set in Vercel (step 2 of section 3). Until then the "Download in Word" button isn't on the live pages, so nobody can click it. Checked 8 Dec 2026: the variable wasn't set, the button wasn't on the live template pages, and the call bar events were recording.
+  - To see the events locally, build and start with the switch on and the analytics script pointed at Vercel's CDN, then watch the network log for `POST /_vercel/insights/event` (it returns 404 locally, which is expected): `GHL_DOWNLOAD_WEBHOOK_URL=http://127.0.0.1:9/local-test NEXT_PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG='{"analytics":{"scriptSrc":"https://va.vercel-scripts.com/v1/script.js"}}' npm run build`, then `GHL_DOWNLOAD_WEBHOOK_URL=http://127.0.0.1:9/local-test npx next start`. The dummy webhook address goes nowhere, so no test lead reaches GHL.
 
 ## 7. Before go-live: email sending
 
